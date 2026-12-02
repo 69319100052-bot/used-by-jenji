@@ -1,0 +1,616 @@
+/* =========================================
+   1. CSS Variables & Color Palette
+   ========================================= */
+:root {
+    --bg-main: #FFFDFB;          /* Cream White / Soft Ivory */
+    --bg-secondary: #FFF3F6;     /* Blush Pink Tint */
+    --bg-accent: #F0F7FC;        /* Baby Blue Tint */
+    --text-primary: #4A3538;     /* Warm Espresso Brown */
+    --text-muted: #8C6D73;       /* Dusty Mauve */
+    --btn-primary: #F285A2;      /* Coquette Rose Pink */
+    --btn-primary-hover: #D96887;
+    --btn-secondary: #92C5EB;    /* Pastel Sky Blue */
+    --btn-secondary-hover: #74B0DE;
+    --border-color: #C86D88;     /* Berry Outline */
+    --white: #FFFFFF;
+
+    --font-en: 'Quicksand', sans-serif;
+    --font-th: 'Mitr', 'Prompt', sans-serif;
+    
+    --shadow-soft: 0 8px 20px rgba(242, 133, 162, 0.15);
+    --shadow-hover: 0 12px 28px rgba(242, 133, 162, 0.25);
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* =========================================
+   2. Reset & Base Styles
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-en), var(--font-th);
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   3. Buttons & Badges
+   ========================================= */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 24px;
+    border-radius: 999px;
+    font-family: var(--font-en), var(--font-th);
+    font-weight: 500;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: var(--transition);
+}
+
+.btn-lg {
+    padding: 12px 30px;
+    font-size: 1.05rem;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+.btn-primary {
+    background-color: var(--btn-primary);
+    color: var(--white);
+    box-shadow: 0 4px 12px rgba(242, 133, 162, 0.3);
+}
+
+.btn-primary:hover {
+    background-color: var(--btn-primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(217, 104, 135, 0.4);
+}
+
+.btn-secondary {
+    background-color: var(--btn-secondary);
+    color: var(--white);
+    box-shadow: 0 4px 12px rgba(146, 197, 235, 0.3);
+}
+
+.btn-secondary:hover {
+    background-color: var(--btn-secondary-hover);
+    transform: translateY(-2px);
+}
+
+.badge-pill {
+    display: inline-block;
+    background-color: var(--bg-secondary);
+    color: var(--border-color);
+    border: 1.5px dashed var(--btn-primary);
+    padding: 4px 16px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.badge-blue {
+    background-color: var(--bg-accent);
+    color: #4B89B8;
+    border-color: var(--btn-secondary);
+}
+
+/* =========================================
+   4. Sticky Navbar
+   ========================================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgba(255, 253, 251, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 2px solid var(--bg-secondary);
+    transition: var(--transition);
+}
+
+.navbar.scrolled {
+    box-shadow: 0 4px 15px rgba(242, 133, 162, 0.12);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 76px;
+}
+
+.brand-logo img {
+    height: 54px;
+    width: auto;
+    object-fit: contain;
+    transition: var(--transition);
+}
+
+.brand-logo:hover img {
+    transform: scale(1.05);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--text-primary);
+    position: relative;
+    padding: 4px 0;
+    transition: var(--transition);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2.5px;
+    background-color: var(--btn-primary);
+    border-radius: 2px;
+    transition: var(--transition);
+}
+
+.nav-link:hover {
+    color: var(--btn-primary);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.mobile-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+/* =========================================
+   5. Hero Section
+   ========================================= */
+.hero-section {
+    padding: 32px 0 48px;
+}
+
+.banner-wrapper {
+    border-radius: 24px;
+    border: 2.5px dashed var(--btn-primary);
+    padding: 8px;
+    background-color: var(--white);
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+}
+
+.hero-banner {
+    width: 100%;
+    border-radius: 18px;
+    object-fit: cover;
+}
+
+.hero-actions {
+    text-align: center;
+    margin-top: 24px;
+}
+
+.hero-tagline {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    margin-bottom: 18px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* =========================================
+   6. Section Headers
+   ========================================= */
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 1.85rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+/* =========================================
+   7. Highlights / 5 Icons Section
+   ========================================= */
+.highlights-section {
+    padding: 50px 0 70px;
+}
+
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.highlight-card {
+    background-color: var(--white);
+    border: 1.5px solid var(--bg-secondary);
+    border-radius: 24px;
+    padding: 26px 16px;
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+}
+
+.highlight-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--btn-primary);
+    box-shadow: var(--shadow-hover);
+}
+
+.icon-box {
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-secondary);
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.icon-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    transition: var(--transition);
+}
+
+.highlight-card:hover .icon-box img {
+    transform: translateY(-5px) scale(1.06);
+}
+
+.highlight-card h3 {
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.highlight-card p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+/* =========================================
+   8. Featured Promotion Section
+   ========================================= */
+.promo-section {
+    background-color: var(--bg-secondary);
+    padding: 70px 0;
+    border-top: 2px dashed rgba(200, 109, 136, 0.25);
+    border-bottom: 2px dashed rgba(200, 109, 136, 0.25);
+}
+
+.promo-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 44px;
+    align-items: center;
+}
+
+.promo-frame {
+    background-color: var(--white);
+    padding: 12px;
+    border-radius: 24px;
+    border: 2px solid var(--border-color);
+    box-shadow: var(--shadow-soft);
+}
+
+.promo-frame img {
+    border-radius: 16px;
+    width: 100%;
+}
+
+.promo-desc {
+    color: var(--text-muted);
+    margin: 16px 0 24px;
+    font-size: 1rem;
+}
+
+.category-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.cat-btn {
+    background-color: var(--white);
+    color: var(--text-primary);
+    border: 1.5px solid var(--btn-secondary);
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-family: var(--font-en), var(--font-th);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.cat-btn:hover,
+.cat-btn.active {
+    background-color: var(--btn-secondary);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.promo-cta-box {
+    background-color: var(--bg-accent);
+    border: 1.5px dashed var(--btn-secondary);
+    border-radius: 20px;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.promo-note {
+    font-weight: 500;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+}
+
+.promo-note i {
+    color: var(--btn-primary);
+    margin-right: 6px;
+}
+
+/* =========================================
+   9. Product Showcase Grid (3 Columns)
+   ========================================= */
+.products-section {
+    padding: 75px 0;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.product-card {
+    background-color: var(--white);
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1.5px solid var(--bg-secondary);
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--btn-primary);
+}
+
+.product-img-box {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--bg-accent);
+}
+
+.product-img-box img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-img-box img {
+    transform: scale(1.04);
+}
+
+.status-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    padding: 5px 13px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--white);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.badge-new {
+    background-color: var(--btn-secondary);
+}
+
+.badge-secondhand {
+    background-color: var(--btn-primary);
+}
+
+.product-info {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.product-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    gap: 8px;
+}
+
+.product-cat {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.product-price {
+    background-color: var(--bg-secondary);
+    color: var(--border-color);
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.product-title {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.product-desc {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+    flex-grow: 1;
+}
+
+/* =========================================
+   10. Footer & CSS Wave Divider
+   ========================================= */
+.footer {
+    background-color: var(--bg-secondary);
+    position: relative;
+    padding-top: 20px;
+}
+
+.wave-divider {
+    position: absolute;
+    top: -48px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.wave-divider svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 50px;
+}
+
+.wave-divider .shape-fill {
+    fill: var(--bg-secondary);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 32px;
+    padding: 40px 0;
+}
+
+.footer-logo {
+    height: 60px;
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+}
+
+.footer-social h4 {
+    margin-bottom: 14px;
+    color: var(--text-primary);
+}
+
+.social-links {
+    display: flex;
+    gap: 14px;
+}
+
+.social-btn {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: var(--white);
+    color: var(--btn-primary);
+    border: 2px solid var(--btn-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: var(--transition);
+}
+
+.social-btn:hover {
+    background-color: var(--btn

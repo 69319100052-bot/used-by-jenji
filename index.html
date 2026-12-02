@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Used by Jenji | เสื้อผ้าสวย ราคาน่ารัก เลือกสไตล์ที่เป็นคุณ</title>
+    
+    <!-- Google Fonts: Quicksand (EN) & Mitr / Prompt (TH) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500;600&family=Prompt:wght@300;400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome สำหรับไอคอนโซเชียลและลูกเล่นเสริม -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Sticky Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="brand-logo">
+                <img src="images/logo.png" alt="Used by Jenji Logo">
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">หน้าแรก</a></li>
+                    <li><a href="#highlights" class="nav-link">จุดเด่นร้าน</a></li>
+                    <li><a href="#promotion" class="nav-link">คอลเลกชัน</a></li>
+                    <li><a href="#products" class="nav-link">สินค้าแนะนำ</a></li>
+                    <li><a href="#contact" class="nav-link">ติดต่อเรา</a></li>
+                </ul>
+                <a href="#products" class="btn btn-primary nav-cta">ช้อปเลย <i class="fa-solid fa-heart"></i></a>
+            </nav>
+
+            <!-- ปุ่ม Hamburger สำหรับมือถือ -->
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="เปิดเมนู">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="banner-wrapper">
+                <img src="images/banner.jpg" alt="Used by Jenji Banner" class="hero-banner">
+            </div>
+            
+            <div class="hero-actions">
+                <p class="hero-tagline">✨ คัดสรรเสื้อผ้ามือหนึ่งและมือสองสภาพนางฟ้า สไตล์ Coquette & Kawaii Boutique ✨</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary btn-lg">
+                        <i class="fa-solid fa-bag-shopping"></i> ดูสินค้าแนะนำ
+                    </a>
+                    <a href="#promotion" class="btn btn-secondary btn-lg">
+                        <i class="fa-solid fa-ribbon"></i> โปรโมชั่นวันนี้
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Highlights Section (ใช้ไอคอนครบทั้ง 5 ชิ้น: icon-01 ถึง icon-05) -->
+    <section class="highlights-section" id="highlights">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-pill">Why Used by Jenji?</span>
+                <h2 class="section-title">น่ารักทุกชิ้น คัดสรรด้วยใจ</h2>
+                <p class="section-subtitle">ช้อปปิ้งสบายใจเหมือนเดินเลือกชุดในร้านบูติกกับเพื่อนสาว</p>
+            </div>
+
+            <div class="highlights-grid">
+                <!-- Icon 01 -->
+                <div class="highlight-card">
+                    <div class="icon-box">
+                        <img src="images/icon-01.png" alt="บูติกคัดพิเศษ">
+                    </div>
+                    <h3>บูติกคัดพิเศษ</h3>
+                    <p>คัดสรรดีไซน์น่ารักทันสมัย แมตช์ง่าย ใส่ได้ทุกโอกาส</p>
+                </div>
+
+                <!-- Icon 02 -->
+                <div class="highlight-card">
+                    <div class="icon-box">
+                        <img src="images/icon-02.png" alt="สะอาดพร้อมใส่">
+                    </div>
+                    <h3>สะอาด พร้อมใส่</h3>
+                    <p>ซักรีดทำความสะอาดฆ่าเชื้ออย่างดี หอมพร้อมใส่ทุกตัว</p>
+                </div>
+
+                <!-- Icon 03 -->
+                <div class="highlight-card">
+                    <div class="icon-box">
+                        <img src="images/icon-03.png" alt="ราคาน่ารัก">
+                    </div>
+                    <h3>ราคาน่ารัก</h3>
+                    <p>เข้าถึงง่าย คุ้มค่าเกินราคา พร้อมโปรโมชั่นสุดพิเศษ</p>
+                </div>
+
+                <!-- Icon 04 -->
+                <div class="highlight-card">
+                    <div class="icon-box">
+                        <img src="images/icon-04.png" alt="อัปเดตคอลเลกชันใหม่">
+                    </div>
+                    <h3>อัปเดตคอลเลกชันใหม่</h3>
+                    <p>มีแบบใหม่หมุนเวียนตลอด ทั้งมือหนึ่งและมือสองสภาพนางฟ้า</p>
+                </div>
+
+                <!-- Icon 05 -->
+                <div class="highlight-card">
+                    <div class="icon-box">
+                        <img src="images/icon-05.png" alt="แพ็กอย่างดีส่งไว">
+                    </div>
+                    <h3>แพ็กอย่างดี ส่งไว</h3>
+                    <p>ใส่ใจทุกออเดอร์ แพ็กน่ารักพร้อมจัดส่งรวดเร็วทันใจ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Featured Promotion / Lookbook Section -->
+    <section class="promo-section" id="promotion">
+        <div class="container">
+            <div class="promo-container">
+                <div class="promo-image-col">
+                    <div class="promo-frame">
+                        <img src="images/promotion.jpg" alt="Used by Jenji Promotion Collection">
+                    </div>
+                </div>
+
+                <div class="promo-content-col">
+                    <span class="badge-pill badge-blue">Curated Collection</span>
+                    <h2 class="section-title">Used by Jenji<br>Secondhand & New Clothing</h2>
+                    <p class="promo-desc">
+                        พบกับเซ็ตเสื้อผ้าสไตล์หวานละมุน โทนพาสเทลสุดคิ้วท์ ไม่ว่าจะเป็นเดรสแขนตุ๊กตา เสื้อครอปแต่งลูกไม้ โบว์ติดผม หรือกระเป๋าสะพายใบโปรด เลือกช้อปตามหมวดหมู่ที่คุณชอบได้เลย!
+                    </p>
+
+                    <!-- ปุ่มกดแยกหมวดหมู่ -->
+                    <div class="category-pills">
+                        <button class="cat-btn active" data-filter="all">All Items ✨</button>
+                        <button class="cat-btn" data-filter="dresses">🎀 Dresses</button>
+                        <button class="cat-btn" data-filter="tops">👚 Tops</button>
+                        <button class="cat-btn" data-filter="bottoms">👖 Skirts & Bottoms</button>
+                        <button class="cat-btn" data-filter="bags">👜 Bags</button>
+                    </div>
+
+                    <div class="promo-cta-box">
+                        <div class="promo-note">
+                            <i class="fa-solid fa-sparkles"></i> ส่งฟรีเมื่อช้อปครบ 500 บาทขึ้นไป!
+                        </div>
+                        <a href="#products" class="btn btn-primary">สั่งซื้อคอลเลกชันนี้</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Product Showcase Grid (ใช้ภาพสินค้าครบทั้ง 3 ชิ้น: product-01 ถึง product-03) -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge-pill">Recommended Sets</span>
+                <h2 class="section-title">สินค้าแนะนำประจำสัปดาห์</h2>
+                <p class="section-subtitle">เลือกชมเซ็ตกระเป๋า เดรส และเครื่องแต่งกายสุดฮิต พร้อมส่งทุกชิ้น</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product Card 1 -->
+                <article class="product-card" data-category="bags">
+                    <div class="product-img-box">
+                        <span class="status-badge badge-new">New Item ✨</span>
+                        <img src="images/product-01.jpg" alt="Pastel Ribbon & Lace Bag Set">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-cat">Bags & Accessories</span>
+                            <span class="product-price">เริ่มต้น 189.-</span>
+                        </div>
+                        <h3 class="product-title">Pastel Ribbon & Lace Bag Set</h3>
+                        <p class="product-desc">กระเป๋าสะพายไหล่แต่งโบว์และลูกไม้ โทนสีชมพู ฟ้าพาสเทล และลายดอกไม้สุดละมุน จุของได้เยอะ น้ำหนักเบา</p>
+                        <button class="btn btn-primary btn-block order-btn" data-product="Pastel Ribbon & Lace Bag Set">
+                            <i class="fa-regular fa-paper-plane"></i> สอบถาม / สั่งซื้อเซ็ตนี้
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product Card 2 -->
+                <article class="product-card" data-category="bottoms">
+                    <div class="product-img-box">
+                        <span class="status-badge badge-secondhand">Secondhand - สภาพ 99%</span>
+                        <img src="images/product-02.jpg" alt="Coquette Gingham & Lace Bottoms">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-cat">Skirts & Bottoms</span>
+                            <span class="product-price">เริ่มต้น 150.-</span>
+                        </div>
+                        <h3 class="product-title">Coquette Gingham & Lace Bottoms</h3>
+                        <p class="product-desc">กระโปรงลายสก็อตชมพู กระโปรงลูกไม้สีครีม กางเกงขายาวทรงสวย และกางเกงขาสั้นผูกโบว์ คัดสภาพเหมือนใหม่</p>
+                        <button class="btn btn-primary btn-block order-btn" data-product="Coquette Gingham & Lace Bottoms">
+                            <i class="fa-regular fa-paper-plane"></i> สอบถาม / สั่งซื้อเซ็ตนี้
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product Card 3 -->
+                <article class="product-card" data-category="dresses">
+                    <div class="product-img-box">
+                        <span class="status-badge badge-new">Best Seller 💖</span>
+                        <img src="images/product-03.jpg" alt="Sweet Pastel Dresses & Tops Set">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-cat">Dresses & Tops</span>
+                            <span class="product-price">เริ่มต้น 179.-</span>
+                        </div>
+                        <h3 class="product-title">Sweet Pastel Dresses & Tops Set</h3>
+                        <p class="product-desc">เดรสแขนตุ๊กตาลายดอกไม้ เดรสลายสก็อตชมพู เสื้อครอปแต่งลูกไม้ และโบว์ติดผมเข้าเซ็ต สไตล์หวานละมุน</p>
+                        <button class="btn btn-primary btn-block order-btn" data-product="Sweet Pastel Dresses & Tops Set">
+                            <i class="fa-regular fa-paper-plane"></i> สอบถาม / สั่งซื้อเซ็ตนี้
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer & Social Contact with CSS Wave Divider -->
+    <footer class="footer" id="contact">
+        <!-- CSS Wave SVG -->
+        <div class="wave-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Used by Jenji Logo" class="footer-logo">
+                <p>เสื้อผ้าสวย ราคาน่ารัก เลือกสไตล์ที่เป็นคุณ<br>เปิดให้บริการและตอบแชททุกวัน เวลา 10:00 - 22:00 น.</p>
+            </div>
+
+            <div class="footer-social">
+                <h4>ติดตามและสั่งซื้อสินค้าได้ที่</h4>
+                <div class="social-links">
+                    <a href="#" class="social-btn line" aria-label="Line Official" title="สั่งซื้อทาง Line">
+                        <i class="fa-brands fa-line"></i>
+                    </a>
+                    <a href="#" class="social-btn instagram" aria-label="Instagram" title="ติดตามทาง Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-btn facebook" aria-label="Facebook" title="ติดตามทาง Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-btn tiktok" aria-label="TikTok" title="ติดตามทาง TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Used by Jenji. All rights reserved. Crafted with <i class="fa-solid fa-heart" style="color: #F285A2;"></i></p>
+        </div>
+    </footer>
+
+    <!-- Modal แจ้งเตือนเมื่อกดสั่งซื้อ -->
+    <div class="modal-overlay" id="order-modal">
+        <div class="modal-box">
+            <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <img src="images/icon-05.png" alt="Order Icon" class="modal-icon">
+            <h3>สนใจสั่งซื้อสินค้า</h3>
+            <p id="modal-product-name" class="modal-product-title">ชื่อสินค้า</p>
+            <p class="modal-desc">ทักแชทหาแอดมินเพื่อขอดูรูปเพิ่มเติม เช็กสต็อก หรือสั่งซื้อได้ทันทีเลยค่ะ!</p>
+            <div class="modal-actions">
+                <a href="#contact" class="btn btn-primary" id="modal-chat-btn">
+                    <i class="fa-brands fa-line"></i> ทักแชท Line OA
+                </a>
+                <a href="#contact" class="btn btn-secondary" id="modal-ig-btn">
+                    <i class="fa-brands fa-instagram"></i> ทัก DM Instagram
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
